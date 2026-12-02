@@ -1,0 +1,56 @@
+# Archivos de compilacion .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# Archivos generados por Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.gradle/
+
+# Archivos de editores e IDE
+.idea/
+.vscode/
+*.iml
+
+# Configuracion local de Android
+local.properties
+key.properties
+
+# Certificados y claves privadas
+*.jks
+*.keystore
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Secretos y variables de entorno
+.env
+.env.*
+secrets.json
+appsettings.Local.json
+
+# Fotografias y evidencias de reportes
+/AlertaVecinal.API/wwwroot/evidencias/
+
+# Respaldos de bases de datos
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+
+# Archivos temporales
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Informe academico
+/Informe_AlertaVecinal.docx
+/Informe_AlertaVecinal.pdf

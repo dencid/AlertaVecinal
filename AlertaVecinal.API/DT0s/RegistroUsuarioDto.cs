@@ -1,0 +1,23 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace AlertaVecinal.API.DTOs
+{
+    public class RegistroUsuarioDto
+    {
+        [Required(ErrorMessage = "El nombre es obligatorio")]
+        [StringLength(100)]
+        public string Nombre { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "El correo es obligatorio")]
+        [EmailAddress(ErrorMessage = "El correo no es válido")]
+        [StringLength(150)]
+        public string Correo { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "La contraseña es obligatoria")]
+        [MinLength(8, ErrorMessage = "La contraseña debe tener al menos 8 caracteres")]
+        public string Password { get; set; } = string.Empty;
+
+        [StringLength(20)]
+        public string? Telefono { get; set; }
+    }
+}
